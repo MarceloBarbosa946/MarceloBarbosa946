@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Marcelo! 👋
 
-<!--
-**MarceloBarbosa946/MarceloBarbosa946** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Software Engineer | C# | .NET
 
-Here are some ideas to get you started:
+Software Engineer with 2.5+ years of experience building and maintaining backend applications, REST APIs, and distributed systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional experience includes working with C#/.NET in financial environments, developing backend services, integrating event-driven solutions with Apache Kafka, and supporting cloud-based applications on AWS.
+
+### 🛠️ Tech Stack
+
+- **Languages:** C#, SQL, JavaScript, Python
+- **Backend:** .NET, ASP.NET Core, REST APIs, Entity Framework Core
+- **Messaging & Architecture:** Apache Kafka, Microservices, Event-Driven Architecture, CQRS
+- **Cloud & DevOps:** AWS, Docker, Azure DevOps, CI/CD
+- **Databases:** SQL Server, PostgreSQL, DynamoDB
+- **Testing:** xUnit, NUnit, Moq
+
+### 🚀 Currently Working On
+
+- Strengthening my C# and .NET skills through practical projects.
+- Exploring software architecture, distributed systems, and automated testing.
+- Building projects to showcase backend engineering practices.
+
+### 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/marcelo-barbosa2307/)
+- [GitHub](https://github.com/MarceloBarbosa946)
